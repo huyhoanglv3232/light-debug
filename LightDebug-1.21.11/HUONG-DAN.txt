@@ -1,0 +1,14 @@
+Không cần cài Gradle (đã có gradlew trong project). Minecraft 1.21.11.
+
+CÁCH 1 - build online bằng GitHub (không cần cài gì):
+1. Tạo tài khoản github.com, tạo repository mới.
+2. Giải nén zip, rồi "Add file > Upload files", kéo toàn bộ file và thư mục vào, Commit.
+3. Thư mục .github hay bị ẩn: nếu chưa có trên repo, bấm "Add file > Create new file",
+   đặt tên .github/workflows/build.yml và dán nội dung file build.yml vào.
+4. Vào tab Actions, đợi dấu xanh, mở lần chạy đó, tải "light-debug-jar" ở mục Artifacts.
+5. Giải nén, bỏ file .jar (không phải -sources) vào thư mục mods cùng Meteor Client.
+
+CÁCH 2 - build trên máy tính:
+1. Cài JDK 21.
+2. Mở cmd trong thư mục project, gõ: gradlew.bat build   (Mac/Linux: bash gradlew build)
+3. File jar nằm trong build/libs.

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "light-debug",
+  "version": "${version}",
+  "name": "Light Debug",
+  "description": "Light Debug and Hidden Player",
+  "authors": [
+    "user"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.lightdebug.LightDebugAddon"
+    ]
+  },
+  "custom": {
+    "meteor-client:color": "225,25,25"
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": [
+      "${mc_version}"
+    ],
+    "meteor-client": "*"
+  }
+}
